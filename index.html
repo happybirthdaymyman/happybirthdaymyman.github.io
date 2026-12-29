@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=1e5ee00d-0b42-4277-a15a-9e2b11952aa9
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#3B101D">
+<title>A little something for you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Montserrat:wght@300;400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{--wine:#3B101D;--wine2:#551827;--beige:#f2e7d6;--beige2:#e6d5bf;--muted:#cdb99f}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--wine);color:var(--beige);font-family:Montserrat,Arial,sans-serif;font-weight:300;display:grid;place-items:center;padding:28px 16px}
+main{width:min(100%,720px);text-align:center}
+.kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted)}
+h1,h2,.script{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400}
+h1{font-size:clamp(42px,8vw,68px);line-height:1.08;margin:18px 0 12px;font-style:italic;white-space:pre-line}
+h2{font-size:clamp(34px,6vw,48px);margin:0 0 16px;font-style:italic}
+p{line-height:1.9}
+.intro{color:var(--beige2);font-size:12px;letter-spacing:.06em;white-space:pre-line}
+.panel{border:1px solid rgba(242,231,214,.22);padding:clamp(24px,6vw,48px);margin:24px auto 0;max-width:620px;background:rgba(255,255,255,.025)}
+input,textarea{width:100%;border:1px solid rgba(84,24,39,.2);background:#fbf5eb;color:var(--wine);padding:13px 14px;font:400 13px Montserrat,sans-serif;outline:none}
+textarea{min-height:120px;resize:vertical;line-height:1.7}
+button{border:1px solid var(--beige2);background:transparent;color:var(--beige);padding:13px 22px;font:400 10px Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:.25s}
+button:hover{background:var(--beige);color:var(--wine)}
+.primary{background:var(--beige);color:var(--wine)}
+.primary:hover{background:var(--beige2)}
+.small{font-size:10px;color:var(--muted);margin-top:16px}
+.hidden{display:none!important}
+.envelope-wrap{margin:32px auto 12px;max-width:260px;cursor:pointer}
+.envelope{height:160px;position:relative;background:var(--beige2);border-radius:3px;box-shadow:0 16px 45px rgba(0,0,0,.18);overflow:hidden}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49.5%,#d7c3a9 50%,transparent 50.5%),linear-gradient(215deg,transparent 49.5%,#e1ceb5 50%,transparent 50.5%)}
+.flap{position:absolute;inset:0 0 auto;height:0;border-left:130px solid transparent;border-right:130px solid transparent;border-top:92px solid #d8c2a6;transform-origin:top;transition:transform .7s;z-index:2}
+.seal{position:absolute;z-index:3;left:50%;top:55%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--wine2);display:grid;place-items:center;color:var(--beige);font:20px Georgia}
+.envelope.open .flap{transform:rotateX(180deg)}
+.letter{background:var(--beige);color:var(--wine);padding:clamp(24px,6vw,48px);text-align:left;margin:24px auto 0;max-width:620px;box-shadow:0 18px 55px rgba(0,0,0,.16)}
+.letter .kicker{color:#987a69}
+.letter p{white-space:pre-wrap;font:400 17px/1.9 "Cormorant Garamond",Georgia,serif}
+.letter-end{text-align:center;margin-top:28px;font:italic 24px "Cormorant Garamond",Georgia,serif}
+.ending{margin:34px auto 0}
+.editor{background:var(--beige);color:var(--wine);text-align:left;padding:24px;margin:24px auto;max-width:720px;border-radius:4px}
+.editor label{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin:15px 0 7px;font-weight:500}
+.editor h2{font-size:32px}
+.editor-note{font-size:11px;line-height:1.7;color:#765b50}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.row button{border-color:var(--wine);color:var(--wine)}
+.row .primary{background:var(--wine);color:var(--beige)}
+.status{font-size:11px;color:#765b50;margin-top:12px}
+.edit-fab{position:fixed;bottom:18px;right:18px;z-index:99;background:var(--beige);color:var(--wine);border:none;border-radius:999px;padding:12px 20px;box-shadow:0 8px 24px rgba(0,0,0,.3);font-weight:500}
+.edit-fab:hover{background:#fff;transform:translateY(-2px)}
+footer{font-size:9px;letter-spacing:.12em;color:var(--muted);margin-top:30px}
+</style>
+</head>
+<body>
+<main id="app" class="">
+  <section id="gate">
+    <div class="kicker" id="gateKicker">A LITTLE SOMETHING FOR YOU</div>
+    <h1 id="gateTitle">A little secret
+awaits you...</h1>
+    <p class="intro" id="gateSubtitle">Enter the birthday code to open your surprise.</p>
+    <div class="panel">
+      <input id="codeInput" type="password" inputmode="numeric" placeholder="Birthday code" aria-label="Birthday code">
+      <div style="margin-top:14px"><button class="primary" id="unlockBtn">Unlock ♡</button></div>
+      <p class="small" id="gateHint">A little date with a big meaning. ♡</p>
+      <p class="small hidden" id="wrong">Not quite — try again ♡</p>
+    </div>
+  </section>
+
+  <section id="welcome" class="hidden">
+    <div class="kicker" id="welcomeKicker"></div>
+    <h1 id="welcomeTitle"></h1>
+    <p class="intro" id="welcomeSubtitle"></p>
+    <div class="envelope-wrap" id="envelopeWrap" role="button" tabindex="0" aria-label="Open your letter">
+      <div class="envelope" id="envelope"><div class="flap"></div><div class="seal">♡</div></div>
+    </div>
+    <button id="openBtn"></button>
+    <div class="letter hidden" id="letter">
+      <div class="kicker" id="letterKicker"></div>
+      <h2 id="letterTitle"></h2>
+      <p id="messageText"></p>
+      <div class="letter-end" id="letterSignoff"></div>
+    </div>
+    <div class="ending hidden" id="ending">
+      <div class="kicker" id="endKicker"></div>
+      <h2 id="endTitle"></h2>
+      <p class="intro" id="endText"></p>
+    </div>
+  </section>
+  <footer>MADE WITH LOVE ♡</footer>
+</main>
+
+
+
+<script>
+(function () {
+  "use strict";
+  var SEAL = {
+  "v": 1,
+  "kdf": "PBKDF2-SHA256",
+  "iter": 310000,
+  "salt": "g0BgXsDLBo2ArQx47Sc+qA==",
+  "iv": "tTNzON/sfbJ5N7xW",
+  "ct": "2Ewuiff77iRTYbDdZaX6RJCb98cL35D0gqoDbc1qZ3NOcw7Z1tth0oUfoRMq+Zg68Bdq3ZjdsnnjGpnL4vR7lu9x1KUxydSDvsHTeC9d4Gy4kDGQLvO7/HxauN3dZfou3pu3No6ETCtLSk/gvce0ULd8DhwVBlIuYe0yXNUuQRb75Yw03lrQ5Qp50V8wH4dyq5jfMXcGExv8YxAO0JJiJMy8/G7Vx6LfUTpAiNAito7xXI/drAqoE91q3z79Vg17zsOAHvkn17WMoFGdLNu/Z3iRWZTmf0ML3bz1mov+sHOAWVp4K8KvPHpompApFwWawU5HBKSKnv8zYKNmB7BT2Gw5uYo784wLJciQxETMciMMyBNyRSLmSegxVlOWuDc/YxilmzGpKD+VH2qKgkVblRiqC2aA1ffbR+aKKZdV+U2/mpe+6qxrupV7qlt0dMBFZs4dInI+luhDo1V9MU50/Qxu4c8jLkudno1Op+NtbClsdqWk3W1QFm+f66lzTi1w5cqLPz7okpA3eO//WxPgYorgIULZd0bebdYL7d5QxG3wMNd9msNmUvc2LzYv5sAuI/d9nTjkfpiC9ns/DlW0QCpOEc2B28FxOvmXNLmBXII+MHMULBxCoBEqg1q95FA3oqJth/94gxGysbhGiVV3ZknAgseY4yqgFrk/htxT91k/EPEqQGz0rtVpBb/Yv/uEnMvd1eCI7N8LLiab+YPtZ+6s272VXhTIeveQQ+3qmIbWFfyx2/Gn05O7dTHITm2NDo1NWmz1y4kXdzrQ/12wrxZJJst/5Cze3wcW87Vtgse6AwTx9yzU7by2VJGALvEFobvXivGtWk7CL518FIheZ/On/rPLsn8oywMOIYpxvUQVtYleXX6HLHkY7OUZMyIwQ8vla4EdzPktEtn+k0pt7dDP3ufAsOCR2+ktQ4eTgpDcoWAg0zsZELNG04zhdGS/Vqll4lwUaglqtuRWtGj7bXQpP7AWgepVIFsbSGDqx4Qf16A3vC5U5jCeZ3O1MYvB+zLMmHErW1S44CReGmLRnvNfk74hedwZhZtVQE0gPew8CBHzwl80cyjUh+pQ0CL4SxEo4+3MGOLFwnBQ9G+1FiBeP9nbK5PWYug7xgnethrSu6Ty2wpaXUk7HutAIyVs7H6u79fmJcIJent56MQ1WfF07FCqjVp+W+DAWm6IMCyTt0+e18jBtHOqAbAKxO5nRrkbrO81SzCfmWsjafQsnt2SRwAQYzWrUlaTRtPjpsFr/OVr5TQ6GQSHFGYOJWsic7jDs7gznl5IhRzSxlC1FXt9UaIVZjYQoR7K0NwRiz+BDm5rtcEsxpN+JjfaJu0GjC/4YwwjQd4ScFE6/Krb/8cN7N7lS9kODQkDuFTAivxGvN1aI61QSYzL+ZW+8ESHQ0rVo26AEZBXDXdMBS3ATZLvggOtpBq4ntWGBf8CnyOy7t+wQYChzMH2sud7QMlopvxLIUe807kCDUCZcg+cR5GWlNu+3euHZ2UtFzwTf1siC3b1+snu0xYDS4/4MOBNVYFZmn2v"
+};
+
+  var $ = function (id) { return document.getElementById(id); };
+  var TARGETS = {"welcomeKicker":"welcomeKicker","welcomeTitle":"welcomeTitle","welcomeSubtitle":"welcomeSubtitle","openBtn":"openButton","letterKicker":"letterKicker","letterTitle":"letterTitle","messageText":"message","letterSignoff":"signoff","endKicker":"endKicker","endTitle":"endTitle","endText":"endText"};
+
+  function fail(msg) {
+    var w = $("wrong");
+    w.textContent = msg || "Not quite \u2014 try again \u2661";
+    w.classList.remove("hidden");
+    var btn = $("unlockBtn");
+    btn.disabled = false;
+    btn.textContent = "Unlock \u2661";
+  }
+
+  function b64(s) {
+    var bin = atob(s), out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  async function deriveKey(code, salt, iter) {
+    var base = await crypto.subtle.importKey(
+      "raw", new TextEncoder().encode(code), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey(
+      { name: "PBKDF2", salt: salt, iterations: iter, hash: "SHA-256" },
+      base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+  }
+
+  async function unseal(code) {
+    var key = await deriveKey(code, b64(SEAL.salt), SEAL.iter);
+    var plain = await crypto.subtle.decrypt(
+      { name: "AES-GCM", iv: b64(SEAL.iv), tagLength: 128 }, key, b64(SEAL.ct));
+    return JSON.parse(new TextDecoder().decode(plain));
+  }
+
+  function render(data) {
+    for (var id in TARGETS) {
+      var el = $(id);
+      if (el) el.textContent = data[TARGETS[id]];
+    }
+  }
+
+  function showWelcome() {
+    $("gate").classList.add("hidden");
+    $("welcome").classList.remove("hidden");
+  }
+
+  function openLetter() {
+    $("envelope").classList.add("open");
+    $("letter").classList.remove("hidden");
+    $("ending").classList.remove("hidden");
+    $("openBtn").classList.add("hidden");
+    try { $("letter").scrollIntoView({ behavior: "smooth", block: "center" }); } catch (e) {}
+  }
+
+  var busy = false;
+  async function unlock() {
+    if (busy) return;
+    var btn = $("unlockBtn");
+    var typed = ($("codeInput").value || "").trim().toLowerCase();
+    $("wrong").classList.add("hidden");
+    if (!typed) { fail("Enter the code first \u2661"); return; }
+    if (!window.crypto || !crypto.subtle) {
+      fail("This browser can\u2019t open the letter. Try another browser.");
+      return;
+    }
+    busy = true;
+    btn.disabled = true;
+    btn.textContent = "Unlocking\u2026";
+    try {
+      var data = await unseal(typed);
+      render(data);
+      showWelcome();
+    } catch (e) {
+      fail();
+    } finally {
+      busy = false;
+      btn.disabled = false;
+      btn.textContent = "Unlock \u2661";
+    }
+  }
+
+  $("unlockBtn").addEventListener("click", unlock);
+  $("codeInput").addEventListener("keydown", function (e) {
+    if (e.key === "Enter") { e.preventDefault(); unlock(); }
+  });
+  $("openBtn").addEventListener("click", openLetter);
+  $("envelopeWrap").addEventListener("click", openLetter);
+  $("envelopeWrap").addEventListener("keydown", function (e) {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLetter(); }
+  });
+})();
+</script>
+
+
+<noscript><p style="text-align:center;font-size:12px;color:#cdb99f;max-width:520px;margin:0 auto">This page needs JavaScript to open the letter. Please enable it, or open the link in Safari or Chrome.</p></noscript>
+</body></html>
